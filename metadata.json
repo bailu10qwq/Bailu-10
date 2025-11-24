@@ -1,0 +1,5 @@
+{
+  "name": "DreamColor",
+  "description": "A magical coloring book generator for children using Gemini 3 Pro. Create custom, printable coloring pages instantly.",
+  "requestFramePermissions": []
+}
